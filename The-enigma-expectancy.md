@@ -2,7 +2,7 @@ This page outlines what we expect from a library calling itself `enigma.*`.
 
 # Principles
 
-1. It should generated an API based on a QIX Engine schema
+1. It should generate an API based on a QIX Engine schema
 1. It should return generated APIs (API instances) whenever it sees a `qHandle` and `qType` reference
 1. It should allow an end user to extend and/or override the generated APIs (mixins)
 1. It does not handle authentication
